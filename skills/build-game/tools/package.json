@@ -1,0 +1,11 @@
+{
+  "name": "game-kit-tools",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Dependencies for the CCC Game Kit tools (asset generation + verify harness).",
+  "type": "module",
+  "dependencies": {
+    "playwright": "^1.48.0",
+    "sharp": "^0.33.5"
+  }
+}

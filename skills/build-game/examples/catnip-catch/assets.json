@@ -1,0 +1,30 @@
+[
+  {
+    "name": "bg",
+    "aspect_ratio": "9:16",
+    "category": "background",
+    "prompt": "A cozy cute illustrated night kitchen interior, warm soft lighting, moonlight through a window, wooden countertops, a few jars and a kettle, a window showing a starry night sky, gentle teal and warm amber color palette, storybook children's-book illustration style, soft painterly shading, no characters, no text, vertical composition, empty floor area at the bottom",
+    "fallbackPrompt": "cozy cute storybook night kitchen interior, warm moonlight, wooden counters, starry window, teal and amber palette, soft painterly, no characters, no text, vertical"
+  },
+  {
+    "name": "hero",
+    "aspect_ratio": "1:1",
+    "category": "character",
+    "prompt": "A cute chubby grey tabby cat sitting and looking up happily with big eyes and a tiny smile, paws raised ready to catch, cozy storybook children's-book illustration style, soft painterly shading, warm friendly, full body, centered, isolated on solid #FF00FF background, no shadow, no text",
+    "fallbackPrompt": "cute chubby grey cartoon cat, big happy eyes, paws up, storybook style, full body, centered, isolated on solid #FF00FF magenta background, no shadow, no text"
+  },
+  {
+    "name": "good",
+    "aspect_ratio": "1:1",
+    "category": "item",
+    "prompt": "A single cute cartoon fish, plump orange and cream colored, friendly simple shape, storybook children's-book illustration style, soft painterly shading, centered, isolated on solid #FF00FF background, no shadow, no text",
+    "fallbackPrompt": "cute cartoon orange fish, plump friendly, storybook style, centered, isolated on solid #FF00FF magenta background, no shadow, no text"
+  },
+  {
+    "name": "bad",
+    "aspect_ratio": "1:1",
+    "category": "hazard",
+    "prompt": "A single cute cartoon round black bomb with a lit sparkling fuse, classic round bomb shape with a small highlight, slightly menacing but cute, storybook children's-book illustration style, soft painterly shading, centered, isolated on solid #FF00FF background, no shadow, no text",
+    "fallbackPrompt": "cute cartoon round black bomb with lit sparkling fuse, classic round shape, storybook style, centered, isolated on solid #FF00FF magenta background, no shadow, no text"
+  }
+]

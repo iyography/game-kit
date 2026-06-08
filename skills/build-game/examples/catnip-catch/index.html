@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>CCC Game Kit</title>
+  <style>
+    html, body {
+      margin: 0; padding: 0; height: 100%;
+      background: #0b0b14; overflow: hidden;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+    #game { width: 100vw; height: 100vh; display: flex; align-items: center; justify-content: center; }
+    canvas { touch-action: none; display: block; }
+  </style>
+</head>
+<body>
+  <div id="game"></div>
+
+  <!-- Phaser 3 from pinned CDN (SRI-locked) -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/phaser@3.80.1/dist/phaser.min.js"
+    integrity="sha384-Fi7F0CYQBHYa+s2vvYJeiqvOQf3tuZ28vafRGXvMt7ijxNTVf3+eXPkNRIUi9JD2"
+    crossorigin="anonymous"></script>
+
+  <!-- Kit modules -->
+  <script src="src/config.js"></script>
+  <script src="src/audio.js"></script>
+  <script src="src/juice.js"></script>
+  <script src="src/pool.js"></script>
+  <script src="src/scenes/Boot.js"></script>
+  <script src="src/scenes/Preload.js"></script>
+  <script src="src/scenes/Menu.js"></script>
+  <script src="src/scenes/Game.js"></script>
+  <script src="src/scenes/GameOver.js"></script>
+  <script src="src/main.js"></script>
+</body>
+</html>

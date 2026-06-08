@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+*.log
+verify-screenshot.png
+probe*.png

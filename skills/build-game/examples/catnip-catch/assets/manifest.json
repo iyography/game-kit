@@ -1,0 +1,45 @@
+{
+  "generatedAt": "2026-06-07T16:10:22.737Z",
+  "assets": [
+    "bg",
+    "hero",
+    "good",
+    "bad"
+  ],
+  "sources": {
+    "bg": "fal.ai",
+    "hero": "fal.ai",
+    "good": "fal.ai",
+    "bad": "fal.ai"
+  },
+  "items": [
+    {
+      "name": "bg",
+      "source": "fal.ai",
+      "detail": "nano-banana-pro",
+      "category": "background",
+      "bytes": 347633
+    },
+    {
+      "name": "hero",
+      "source": "fal.ai",
+      "detail": "nano-banana-pro",
+      "category": "character",
+      "bytes": 412073
+    },
+    {
+      "name": "good",
+      "source": "fal.ai",
+      "detail": "nano-banana-pro",
+      "category": "item",
+      "bytes": 345585
+    },
+    {
+      "name": "bad",
+      "source": "fal.ai",
+      "detail": "nano-banana-pro",
+      "category": "hazard",
+      "bytes": 213018
+    }
+  ]
+}

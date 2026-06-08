@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>CCC Game Kit</title>
+
+  <!-- CCC GAME UI DESIGN SYSTEM: mesh-gradient bg + frosted .stage frame + fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="game-ui.css" />
+</head>
+<body>
+  <!-- frosted-glass card that frames + centers the canvas -->
+  <div class="stage-wrap">
+    <div class="stage">
+      <div class="stage-header">
+        <h1 class="stage-title"><span class="dot"></span>CCC Game Kit</h1>
+        <div class="stage-controls" id="controls">
+          <button id="btn-mute"  title="Mute">SOUND</button>
+          <button id="btn-reset" title="Restart">RESTART</button>
+        </div>
+      </div>
+      <div id="game"></div>
+    </div>
+  </div>
+
+  <!-- Phaser 3 from pinned CDN (SRI-locked) -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/phaser@3.80.1/dist/phaser.min.js"
+    integrity="sha384-Fi7F0CYQBHYa+s2vvYJeiqvOQf3tuZ28vafRGXvMt7ijxNTVf3+eXPkNRIUi9JD2"
+    crossorigin="anonymous"></script>
+
+  <!-- Wait for the display + body fonts so they render INSIDE the canvas. -->
+  <script>
+    window.__fontsReady = (document.fonts && document.fonts.ready)
+      ? Promise.race([
+          Promise.all([
+            document.fonts.load('700 44px "Space Grotesk"'),
+            document.fonts.load('600 15px "Inter"'),
+          ]).then(() => document.fonts.ready),
+          new Promise((r) => setTimeout(r, 1500)), // never block boot > 1.5s
+        ])
+      : Promise.resolve();
+  </script>
+
+  <!-- Kit modules -->
+  <script src="src/config.js"></script>
+  <script src="src/gameui.js"></script>
+  <script src="src/audio.js"></script>
+  <script src="src/juice.js"></script>
+  <script src="src/pool.js"></script>
+  <script src="src/scenes/Boot.js"></script>
+  <script src="src/scenes/Preload.js"></script>
+  <script src="src/scenes/Menu.js"></script>
+  <script src="src/scenes/Game.js"></script>
+  <script src="src/scenes/GameOver.js"></script>
+  <script src="src/main.js"></script>
+</body>
+</html>

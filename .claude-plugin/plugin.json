@@ -1,0 +1,9 @@
+{
+  "name": "game-kit",
+  "description": "Build a polished, juicy, real-asset browser game from one line — to the Claude Code Club Game Standard (right engine per game, real art, juice, sound, and a 0-console-error verify gate).",
+  "version": "1.0.0",
+  "author": {
+    "name": "Claude Code Club",
+    "url": "https://claudecodeclub.ai"
+  }
+}
